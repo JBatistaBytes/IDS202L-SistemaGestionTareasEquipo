@@ -1,0 +1,476 @@
+{
+  "$id": "1",
+  "Usuarios": [
+    {
+      "$id": "2",
+      "idUsuario": "USR-001",
+      "nombre": "Ana",
+      "apellido": "Martínez",
+      "correo": "1101234@est.intec.edu.do",
+      "clave": "1234",
+      "activo": true,
+      "fechaRegistro": "2026-04-13T00:00:00"
+    },
+    {
+      "$id": "3",
+      "idUsuario": "USR-002",
+      "nombre": "Luis",
+      "apellido": "Ramírez",
+      "correo": "1102345@est.intec.edu.do",
+      "clave": "1234",
+      "activo": true,
+      "fechaRegistro": "2026-04-13T00:00:00"
+    },
+    {
+      "$id": "4",
+      "idUsuario": "USR-003",
+      "nombre": "Carla",
+      "apellido": "Pérez",
+      "correo": "1103456@est.intec.edu.do",
+      "clave": "1234",
+      "activo": true,
+      "fechaRegistro": "2026-04-14T00:00:00"
+    },
+    {
+      "$id": "5",
+      "idUsuario": "USR-004",
+      "nombre": "José",
+      "apellido": "Gómez",
+      "correo": "1104567@est.intec.edu.do",
+      "clave": "1234",
+      "activo": true,
+      "fechaRegistro": "2026-04-14T00:00:00"
+    },
+    {
+      "$id": "6",
+      "idUsuario": "USR-005",
+      "nombre": "María",
+      "apellido": "López",
+      "correo": "1105678@est.intec.edu.do",
+      "clave": "1234",
+      "activo": true,
+      "fechaRegistro": "2026-04-15T00:00:00"
+    }
+  ],
+  "Equipos": [
+    {
+      "$id": "7",
+      "idEquipo": "EQ-001",
+      "nombre": "Equipo Alpha",
+      "cantidadMinimaIntegrantes": 5
+    }
+  ],
+  "Integrantes": [
+    {
+      "$id": "8",
+      "idEquipoXUsuario": "EUX-001",
+      "fechaIngreso": "2026-04-14T00:00:00",
+      "rolUsuario": 0,
+      "activo": true,
+      "equipo": {
+        "$ref": "7"
+      },
+      "usuario": {
+        "$ref": "2"
+      }
+    },
+    {
+      "$id": "9",
+      "idEquipoXUsuario": "EUX-002",
+      "fechaIngreso": "2026-04-14T00:00:00",
+      "rolUsuario": 1,
+      "activo": true,
+      "equipo": {
+        "$ref": "7"
+      },
+      "usuario": {
+        "$ref": "3"
+      }
+    },
+    {
+      "$id": "10",
+      "idEquipoXUsuario": "EUX-003",
+      "fechaIngreso": "2026-04-14T00:00:00",
+      "rolUsuario": 1,
+      "activo": true,
+      "equipo": {
+        "$ref": "7"
+      },
+      "usuario": {
+        "$ref": "4"
+      }
+    },
+    {
+      "$id": "11",
+      "idEquipoXUsuario": "EUX-004",
+      "fechaIngreso": "2026-04-15T00:00:00",
+      "rolUsuario": 1,
+      "activo": true,
+      "equipo": {
+        "$ref": "7"
+      },
+      "usuario": {
+        "$ref": "5"
+      }
+    },
+    {
+      "$id": "12",
+      "idEquipoXUsuario": "EUX-005",
+      "fechaIngreso": "2026-04-15T00:00:00",
+      "rolUsuario": 1,
+      "activo": true,
+      "equipo": {
+        "$ref": "7"
+      },
+      "usuario": {
+        "$ref": "6"
+      }
+    }
+  ],
+  "Proyectos": [
+    {
+      "$id": "13",
+      "idProyecto": "PROY-001",
+      "nombre": "Sistema de Gestión de Proyectos en Equipo",
+      "descripcion": "Proyecto académico para administrar tareas, archivos, progreso y actividades del equipo.",
+      "fechaCreacion": "2026-04-14T00:00:00",
+      "porcentajeProgreso": 25.0,
+      "equipo": {
+        "$ref": "7"
+      }
+    }
+  ],
+  "Tareas": [
+    {
+      "$id": "14",
+      "idTarea": "TAR-001",
+      "titulo": "Definir requisitos funcionales",
+      "descripcion": "Levantar y documentar los requisitos principales del sistema.",
+      "fechaCreacion": "2026-04-14T00:00:00",
+      "fechaEntrega": "2026-04-18T00:00:00",
+      "estadoTarea": 0,
+      "retrasada": false,
+      "proyecto": {
+        "$ref": "13"
+      },
+      "responsable": {
+        "$ref": "3"
+      }
+    },
+    {
+      "$id": "15",
+      "idTarea": "TAR-002",
+      "titulo": "Diseñar diagrama de casos de uso",
+      "descripcion": "Modelar los actores, casos de uso y relaciones principales.",
+      "fechaCreacion": "2026-04-14T00:00:00",
+      "fechaEntrega": "2026-04-19T00:00:00",
+      "estadoTarea": 1,
+      "retrasada": false,
+      "proyecto": {
+        "$ref": "13"
+      },
+      "responsable": {
+        "$ref": "4"
+      }
+    },
+    {
+      "$id": "16",
+      "idTarea": "TAR-003",
+      "titulo": "Diseñar diagrama de clases",
+      "descripcion": "Construir la estructura de clases, atributos, métodos y relaciones.",
+      "fechaCreacion": "2026-04-14T00:00:00",
+      "fechaEntrega": "2026-04-20T00:00:00",
+      "estadoTarea": 2,
+      "retrasada": false,
+      "proyecto": {
+        "$ref": "13"
+      },
+      "responsable": {
+        "$ref": "5"
+      }
+    },
+    {
+      "$id": "17",
+      "idTarea": "TAR-004",
+      "titulo": "Preparar documentación final",
+      "descripcion": "Redactar el documento consolidado con los diagramas y explicaciones.",
+      "fechaCreacion": "2026-04-14T00:00:00",
+      "fechaEntrega": "2026-04-17T00:00:00",
+      "estadoTarea": 3,
+      "retrasada": true,
+      "proyecto": {
+        "$ref": "13"
+      },
+      "responsable": {
+        "$ref": "6"
+      }
+    }
+  ],
+  "Comentarios": [
+    {
+      "$id": "18",
+      "idComentario": "COM-001",
+      "contenido": "Ya inicié el levantamiento de requisitos base.",
+      "fechaComentario": "2026-04-18T14:20:00",
+      "autor": {
+        "$ref": "3"
+      },
+      "tarea": {
+        "$ref": "14"
+      }
+    },
+    {
+      "$id": "19",
+      "idComentario": "COM-002",
+      "contenido": "El diagrama de clases quedó terminado y revisado.",
+      "fechaComentario": "2026-04-20T19:05:00",
+      "autor": {
+        "$ref": "5"
+      },
+      "tarea": {
+        "$ref": "16"
+      }
+    }
+  ],
+  "Archivos": [
+    {
+      "$id": "20",
+      "idArchivo": "ARC-001",
+      "nombreArchivo": "RequisitosFuncionales.pdf",
+      "tipoArchivo": "pdf",
+      "tamanoMB": 2.4,
+      "rutaArchivo": "/proyectos/proy001/requisitos/RequisitosFuncionales.pdf",
+      "fechaCarga": "2026-04-18T14:35:00",
+      "cargadoPor": {
+        "$ref": "3"
+      },
+      "proyecto": {
+        "$ref": "13"
+      },
+      "tarea": {
+        "$ref": "14"
+      }
+    },
+    {
+      "$id": "21",
+      "idArchivo": "ARC-002",
+      "nombreArchivo": "DiagramaClasesVFinal.png",
+      "tipoArchivo": "png",
+      "tamanoMB": 1.8,
+      "rutaArchivo": "/proyectos/proy001/diagramas/DiagramaClasesVFinal.png",
+      "fechaCarga": "2026-04-20T19:15:00",
+      "cargadoPor": {
+        "$ref": "5"
+      },
+      "proyecto": {
+        "$ref": "13"
+      },
+      "tarea": {
+        "$ref": "16"
+      }
+    }
+  ],
+  "Notificaciones": [
+    {
+      "$id": "22",
+      "idNotificacion": "NOT-001",
+      "mensaje": "Se te ha asignado la tarea: Definir requisitos funcionales.",
+      "fechaGeneracion": "2026-04-14T08:36:00",
+      "leida": true,
+      "tipoNotificacion": 0,
+      "usuario": {
+        "$ref": "3"
+      },
+      "tarea": {
+        "$ref": "14"
+      }
+    },
+    {
+      "$id": "23",
+      "idNotificacion": "NOT-002",
+      "mensaje": "Se te ha asignado la tarea: Diseñar diagrama de casos de uso.",
+      "fechaGeneracion": "2026-04-14T08:46:00",
+      "leida": true,
+      "tipoNotificacion": 0,
+      "usuario": {
+        "$ref": "4"
+      },
+      "tarea": {
+        "$ref": "15"
+      }
+    },
+    {
+      "$id": "24",
+      "idNotificacion": "NOT-003",
+      "mensaje": "Se te ha asignado la tarea: Diseñar diagrama de clases.",
+      "fechaGeneracion": "2026-04-14T08:56:00",
+      "leida": true,
+      "tipoNotificacion": 0,
+      "usuario": {
+        "$ref": "5"
+      },
+      "tarea": {
+        "$ref": "16"
+      }
+    },
+    {
+      "$id": "25",
+      "idNotificacion": "NOT-004",
+      "mensaje": "Se te ha asignado la tarea: Preparar documentación final.",
+      "fechaGeneracion": "2026-04-14T09:06:00",
+      "leida": false,
+      "tipoNotificacion": 0,
+      "usuario": {
+        "$ref": "6"
+      },
+      "tarea": {
+        "$ref": "17"
+      }
+    },
+    {
+      "$id": "26",
+      "idNotificacion": "NOT-005",
+      "mensaje": "La tarea Preparar documentación final está retrasada.",
+      "fechaGeneracion": "2026-04-18T08:00:00",
+      "leida": false,
+      "tipoNotificacion": 2,
+      "usuario": {
+        "$ref": "6"
+      },
+      "tarea": {
+        "$ref": "17"
+      }
+    }
+  ],
+  "Historial": [
+    {
+      "$id": "27",
+      "idHistorialActividad": "HIS-001",
+      "accion": "Crear y asignar tarea",
+      "fechaRegistro": "2026-04-14T08:35:00",
+      "descripcion": "Se creó y asignó la tarea TAR-001 a Luis Ramírez.",
+      "entidadEmisora": "Tarea",
+      "tipoActividad": 7,
+      "usuario": {
+        "$ref": "2"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    },
+    {
+      "$id": "28",
+      "idHistorialActividad": "HIS-002",
+      "accion": "Crear y asignar tarea",
+      "fechaRegistro": "2026-04-14T08:45:00",
+      "descripcion": "Se creó y asignó la tarea TAR-002 a Carla Pérez.",
+      "entidadEmisora": "Tarea",
+      "tipoActividad": 7,
+      "usuario": {
+        "$ref": "2"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    },
+    {
+      "$id": "29",
+      "idHistorialActividad": "HIS-003",
+      "accion": "Crear y asignar tarea",
+      "fechaRegistro": "2026-04-14T08:55:00",
+      "descripcion": "Se creó y asignó la tarea TAR-003 a José Gómez.",
+      "entidadEmisora": "Tarea",
+      "tipoActividad": 7,
+      "usuario": {
+        "$ref": "2"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    },
+    {
+      "$id": "30",
+      "idHistorialActividad": "HIS-004",
+      "accion": "Crear y asignar tarea",
+      "fechaRegistro": "2026-04-14T09:05:00",
+      "descripcion": "Se creó y asignó la tarea TAR-004 a María López.",
+      "entidadEmisora": "Tarea",
+      "tipoActividad": 7,
+      "usuario": {
+        "$ref": "2"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    },
+    {
+      "$id": "31",
+      "idHistorialActividad": "HIS-005",
+      "accion": "Subir archivo",
+      "fechaRegistro": "2026-04-18T14:35:00",
+      "descripcion": "Luis Ramírez subió el archivo RequisitosFuncionales.pdf.",
+      "entidadEmisora": "Archivo",
+      "tipoActividad": 11,
+      "usuario": {
+        "$ref": "3"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    },
+    {
+      "$id": "32",
+      "idHistorialActividad": "HIS-006",
+      "accion": "Actualizar estado",
+      "fechaRegistro": "2026-04-20T18:50:00",
+      "descripcion": "José Gómez marcó la tarea TAR-003 como completada.",
+      "entidadEmisora": "Tarea",
+      "tipoActividad": 8,
+      "usuario": {
+        "$ref": "5"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    },
+    {
+      "$id": "33",
+      "idHistorialActividad": "HIS-007",
+      "accion": "Marcar tarea retrasada",
+      "fechaRegistro": "2026-04-18T08:00:00",
+      "descripcion": "El sistema marcó la tarea TAR-004 como retrasada.",
+      "entidadEmisora": "Tarea",
+      "tipoActividad": 9,
+      "usuario": {
+        "$ref": "2"
+      },
+      "proyecto": {
+        "$ref": "13"
+      }
+    }
+  ],
+  "Sesiones": [
+    {
+      "$id": "34",
+      "idSesion": "SES-001",
+      "fechaInicio": "2026-04-14T08:10:00",
+      "fechaFin": "2026-04-14T10:35:00",
+      "activa": false,
+      "token": "TK-001-ANA",
+      "usuario": {
+        "$ref": "2"
+      }
+    },
+    {
+      "$id": "35",
+      "idSesion": "SES-002",
+      "fechaInicio": "2026-04-22T09:00:00",
+      "fechaFin": "0001-01-01T00:00:00",
+      "activa": true,
+      "token": "TK-002-LUIS",
+      "usuario": {
+        "$ref": "3"
+      }
+    }
+  ]
+}
